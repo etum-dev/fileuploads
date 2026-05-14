@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+	<rect x="20" y="120" width="40" height="30" fill="blue" />
+  <script>confirm(1)</script>
+
+</svg>
